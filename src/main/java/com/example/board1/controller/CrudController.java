@@ -16,7 +16,7 @@ public class CrudController {
         this.crudService = crudService;
     }
 
-    @PostMapping
+    @PostMapping("/create")
     public void create(
             @RequestBody BoardRequest boardRequest
 
