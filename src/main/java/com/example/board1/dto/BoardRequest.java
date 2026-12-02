@@ -1,4 +1,9 @@
 package com.example.board1.dto;
 
-public class BoardRequest {
+public record BoardRequest(
+        String title,
+        String content,
+        String name
+) {
+
 }
