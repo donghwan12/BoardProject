@@ -2,6 +2,7 @@ package com.example.board1.service;
 
 
 import com.example.board1.dto.BoardRequest;
+import com.example.board1.entity.BoardEntity;
 import com.example.board1.repository.BoardRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -14,15 +15,14 @@ public class CrudServiceImpl implements CrudService{
 
     private final BoardRepository boardRepository;
 
-    public CrudServiceImpl(BoardRepository boardRepository) {
-        this.boardRepository = boardRepository;
-    }
+
 
 
     @Override
     public void create(BoardRequest boardRequest) {
+        BoardEntity boardEntity=requestToEntity(boardRequest);
 
-        boardRepository.save();
+        boardRepository.save(boardEntity);
     }
 
     @Override

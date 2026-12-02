@@ -1,15 +1,14 @@
 package com.example.board1.entity;
 
-import lombok.Builder;
+import lombok.*;
 import jakarta.persistence.*;
 
-import tools.jackson.databind.annotation.JsonPOJOBuilder;
-
-import javax.annotation.processing.Generated;
-
+@Getter
 @Entity
 @Builder
-public class BoradEntity {
+@AllArgsConstructor
+@NoArgsConstructor(access = AccessLevel.PROTECTED)
+public class BoardEntity {
 
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
